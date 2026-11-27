@@ -1,0 +1,39 @@
+
+.volunteer-list-section {
+  margin-top: 35px;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #D0D8C2;
+}
+
+.volunteer-list-section h2 {
+  color: #354D3A;
+  margin-top: 0;
+}
+
+.volunteer-table-wrapper {
+  overflow-x: auto;
+}
+
+.volunteer-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.volunteer-table th,
+.volunteer-table td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #D0D8C2;
+}
+
+.volunteer-table th {
+  background: #354D3A;
+  color: white;
+}
+
+.volunteer-table tr:hover {
+  background: #F1F3E8;
+}

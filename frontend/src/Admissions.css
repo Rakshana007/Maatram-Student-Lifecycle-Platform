@@ -1,0 +1,144 @@
+
+.admissions-page {
+  min-height: 100vh;
+  background: #F8FAFC;
+  padding: 60px 8%;
+}
+
+.admissions-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.admissions-header h1 {
+  color: #1E3A5F;
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.admissions-header > p:last-child {
+  color: #64748B;
+}
+
+.admission-form-card {
+  max-width: 650px;
+  margin: auto;
+  background: #FFFFFF;
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(30, 58, 95, 0.08);
+}
+
+.admission-form-card h2 {
+  color: #1E3A5F;
+  margin-bottom: 10px;
+}
+
+.admission-form-card > p {
+  color: #64748B;
+  margin-bottom: 30px;
+}
+
+.admission-form-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.admission-form-card label {
+  color: #1F2937;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.admission-form-card input,
+.admission-form-card select {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 22px;
+  border: 1px solid #CBD5E1;
+  border-radius: 7px;
+  font-size: 14px;
+  background: #FFFFFF;
+}
+
+.admission-form-card input:focus,
+.admission-form-card select:focus {
+  outline: none;
+  border-color: #14B8A6;
+}
+
+.admission-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.draft-btn,
+.submit-btn {
+  flex: 1;
+  padding: 14px;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.draft-btn {
+  background: #FFFFFF;
+  color: #1E3A5F;
+  border: 1px solid #1E3A5F;
+}
+
+.submit-btn {
+  background: #1E3A5F;
+  color: #FFFFFF;
+  border: none;
+}
+
+.draft-btn:hover {
+  background: #F1F5F9;
+}
+
+.submit-btn:hover {
+  background: #14B8A6;
+}
+
+@media (max-width: 600px) {
+  .admissions-page {
+    padding: 35px 5%;
+  }
+
+  .admission-form-card {
+    padding: 25px;
+  }
+
+  .admission-buttons {
+    flex-direction: column;
+  }
+}
+.admission-back-btn {
+  background: transparent;
+  color: #1E3A5F;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.admission-back-btn:hover {
+  color: #14B8A6;
+}
+.delete-btn {
+  background: #B94040;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

@@ -1,0 +1,20 @@
+
+### 1. Get all activities
+GET http://localhost:5000/api/activities
+
+###
+
+### 2. Register a volunteer
+POST http://localhost:5000/api/volunteers
+Content-Type: application/json
+
+{
+  "name": "Test Volunteer",
+  "email": "test@example.com",
+  "activity": "6b0123b763c897a81c13bbad"
+}
+
+###
+
+### 3. Check updated volunteer count
+GET http://localhost:5000/api/activities
